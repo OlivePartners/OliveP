@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Olive Partners Limited</title>
+ 
+<link href=https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;500&display=swap rel="stylesheet">
+ 
+<style>
+ 
+html {
+    scroll-behavior: smooth;
+}
+ 
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background: #F8F8F5;
+    color: #1c1c1c;
+}
+ 
+/* NAV */
+.nav {
+    position: fixed;
+    width: 100%;
+    top: 0;
+    background: rgba(255,255,255,0.96);
+    padding: 20px 0;
+    z-index: 1000;
+    border-bottom: 1px solid #eee;
+}
+ 
+.nav-inner {
+    width: 88%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+ 
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    letter-spacing: 0.5px;
+}
+ 
+.nav a {
+    text-decoration: none;
+    color: #222;
+    margin-left: 30px;
+    font-size: 14px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+ 
+.nav a:hover {
+    color: #C2A85A;
+}
+ 
+/* HERO */
+.hero {
+    height: 100vh;
+    background: linear-gradient(rgba(25,35,20,0.75), rgba(25,35,20,0.75)),
+    url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    display: flex;
+    align-items: center;
+}
+ 
+.container {
+    width: 88%;
+    margin: auto;
+}
+ 
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 64px;
+    line-height: 1.1;
+    margin-bottom: 25px;
+}
+ 
+.hero p {
+    max-width: 550px;
+    font-size: 18px;
+    line-height: 1.7;
+}
+ 
+.btn {
+    background: #C2A85A;
+    padding: 14px 30px;
+    text-decoration: none;
+    color: white;
+    display: inline-block;
+    margin-top: 30px;
+    transition: 0.3s;
+}
+ 
+.btn:hover {
+    background: #a88f4c;
+}
+ 
+/* SECTIONS */
+.section {
+    padding: 110px 0;
+}
+ 
+h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    margin-bottom: 25px;
+}
+ 
+p {
+    max-width: 720px;
+    line-height: 1.8;
+    color: #444;
+}
+ 
+/* STRIP */
+.strip {
+    background: #efefe9;
+    padding: 30px 0;
+}
+ 
+.strip-inner {
+    display: flex;
+    justify-content: space-around;
+    font-weight: 500;
+}
+ 
+/* GRID */
+.columns {
+    display: flex;
+    gap: 50px;
+    margin-top: 60px;
+}
+ 
+.column h3 {
+    margin-bottom: 10px;
+}
+ 
+/* IMAGE BREAK */
+.image-section {
+    height: 420px;
+    background: url('https://images.unsplash.com/photo-1507089947368-19c1da9775ae');
+    background-size: cover;
+    background-position: center;
+}
+ 
+/* DARK */
+.dark {
+    background: #2F3E1F;
+    color: white;
+    text-align: center;
+}
+ 
+.dark p {
+    color: #ddd;
+}
+ 
+/* FOOTER */
+.footer {
+    background: #111;
+    color: #aaa;
+    padding: 60px 0;
+    font-size: 14px;
+}
+ 
+.footer-inner {
+    width: 88%;
+    margin: auto;
+}
+ 
+.footer small {
+    display: block;
+    margin-top: 20px;
+    color: #666;
+}
+ 
+</style>
+</head>
+ 
+<body>
+ 
+<!-- NAV -->
+<div class="nav">
+    <div class="nav-inner">
+        <div class="logo">Olive Partners Limited</div>
+        <div>
+            <a href="#">Home</a>
+            <a href="#strategy">Strategy</a>
+            <a href="#assisted">Assisted Living</a>
+            <a href="#approach">Our Approach</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </div>
+</div>
+ 
+<!-- HERO -->
+<div class="hero">
+    <div class="container">
+        <h1>Disciplined Residential Property Investment</h1>
+ 
+        <p>
+        Olive Partners Limited is a privately owned UK property company focused on the long-term acquisition, management, and stewardship of residential real estate assets.
+        </p>
+ 
+        <a href="#contact" class="btn">Contact Us</a>
+    </div>
+</div>
+ 
+<!-- STRIP -->
+<div class="strip">
+    <div class="container strip-inner">
+        <div>UK-Based</div>
+        <div>Privately Owned</div>
+        <div>Long-Term Investment Approach</div>
+    </div>
+</div>
+ 
+<!-- ABOUT -->
+<div class="section">
+    <div class="container">
+        <h2>About</h2>
+ 
+        <p>
+        Olive Partners Limited operates within the UK residential property sector, focusing on the ownership and professional management of housing assets.
+        </p>
+ 
+        <p>
+        The company adopts a long-term perspective, prioritising asset quality, operational efficiency, and sustainable income generation.
+        </p>
+    </div>
+</div>
+ 
+<!-- IMAGE -->
+<div class="image-section"></div>
+ 
+<!-- STRATEGY -->
+<div class="section" id="strategy">
+    <div class="container">
+        <h2>Investment Strategy</h2>
+ 
+        <p>
+        Our strategy is centred on acquiring residential properties in locations supported by strong fundamentals, including population growth, infrastructure, and long-term demand.
+        </p>
+ 
+        <p>
+        We maintain a disciplined approach to capital allocation, ensuring each asset aligns with clearly defined performance and risk criteria.
+        </p>
+    </div>
+</div>
+ 
+<!-- ACTIVITIES -->
+<div class="section">
+    <div class="container">
+        <h2>Activities</h2>
+ 
+        <div class="columns">
+            <div class="column">
+                <h3>Acquisition</h3>
+                <p>Identifying and securing residential assets with strong long-term fundamentals.</p>
+            </div>
+ 
+            <div class="column">
+                <h3>Asset Management</h3>
+                <p>Structured oversight focused on performance, compliance, and value preservation.</p>
+            </div>
+ 
+            <div class="column">
+                <h3>Partnerships</h3>
+                <p>Working alongside agents and operators to enhance asset performance and delivery.</p>
+            </div>
+        </div>
+    </div>
+</div>
+ 
+<!-- ASSISTED -->
+<div class="section" id="assisted" style="background:#f4f4ef;">
+    <div class="container">
+        <h2>Assisted Living</h2>
+ 
+        <p>
+        Olive Partners Limited is expanding its focus to include assisted living opportunities, reflecting increasing demand for high-quality supported accommodation across the UK.
+        </p>
+ 
+        <p>
+        The company seeks to work with experienced operators to deliver well-managed environments aligned with evolving care and housing requirements.
+        </p>
+    </div>
+</div>
+ 
+<!-- APPROACH -->
+<div class="section dark" id="approach">
+    <div class="container">
+        <h2>Our Approach</h2>
+ 
+        <p>
+        We take a disciplined, long-term approach to property ownership, focusing on resilience, operational quality, and responsible asset stewardship.
+        </p>
+ 
+        <p>
+        Our objective is to deliver stable, sustainable performance across market cycles.
+        </p>
+    </div>
+</div>
+ 
+<!-- CONTACT -->
+<div class="section" id="contact">
+    <div class="container">
+        <h2>Contact</h2>
+ 
+        <p>
+        Olive Partners Limited<br>
+        13 Stilwell Drive<br>
+        Uxbridge, UB8 3WF<br>
+        United Kingdom
+        </p>
+ 
+        <p>
+        Telephone:<br>
+        07930187711<br>
+        0791747621
+        </p>
+ 
+        <p>Email: info@olivepartners.co.uk</p>
+    </div>
+</div>
+ 
+<!-- FOOTER -->
+<div class="footer">
+    <div class="footer-inner">
+        <div>© Olive Partners Limited</div>
+ 
+        <small>
+        Olive Partners Limited is a company registered in England and Wales.
+        The company operates within the residential property sector and does not provide regulated financial advice.
+        </small>
+    </div>
+</div>
+ 
+</body>
+</html>
